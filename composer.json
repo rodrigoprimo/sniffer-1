@@ -1,6 +1,6 @@
 {
   "name": "kodzila/sniffer",
-  "type": "library",
+  "type": "phpcodesniffer-standard",
   "description": "Ruleset to codesniffer for Kodzila projects",
   "authors": [
     {
